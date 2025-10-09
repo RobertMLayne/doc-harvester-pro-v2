@@ -1,4 +1,10 @@
+# Git LFS configuration for doc-harvester-pro-v2
+# Generated on 2025-10-09 01:58:38
+
+# Node.js executables and large files
 *.exe filter=lfs diff=lfs merge=lfs -text
+node.exe filter=lfs diff=lfs merge=lfs -text
+# Common large files
 *.bin filter=lfs diff=lfs merge=lfs -text
 *.dll filter=lfs diff=lfs merge=lfs -text
 *.zip filter=lfs diff=lfs merge=lfs -text
